@@ -1,3 +1,4 @@
+// Guard: resignation stays one line inside the 280-character gate.
 // The umbrella is not lost. It has resigned, and it has paperwork.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
